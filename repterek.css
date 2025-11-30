@@ -1,0 +1,85 @@
+html {
+    font-family: sans-serif;
+}
+
+header {
+    background-color: grey;
+    width: 100%;
+    margin: 0;
+    height: 80px;
+    border-bottom: 3px solid black;
+}
+
+body {
+    margin: 0;
+}
+
+h1 {
+    margin: 0;
+    text-align: center;
+    padding-top: 20px;
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
+}
+img {
+    max-width: 30px;
+    float: left;
+}
+
+a {
+    color: turquoise;
+}
+
+.nevek {
+    margin-top: 4px;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.beljebb {
+    padding-left: 12px;
+
+}
+
+.bold {
+    font-weight: bold;
+}
+#cim {
+    text-align: left;
+    margin-top: 15px;
+    margin-bottom: 18px;
+    padding: 0;
+}
+
+button {
+
+    margin: auto;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    margin-top: 35px;
+}
+#container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 800px;
+}
+.resz{
+    width: 200px;
+    border: 1px solid black;
+    margin: 20px;
+    padding: 7px;
+}
+.felbr{
+    height: 6px;
+    margin: 0;
+}
+nav{
+    margin-top: 2%;
+}
